@@ -14,9 +14,9 @@ pokedex = pokedex.client(version, user_agent)
 
 #### Example
 ```py
-import pokedex
+from pokedex import pokedex
 
-pokedex = pokedex.client(version='v1', user_agent='ExampleApp (https://example.com, v2.0.1)')
+pokedex = pokedex.Pokedex(version='v1', user_agent='ExampleApp (https://example.com, v2.0.1)')
 ```
 
 ### Available Endpoints

@@ -1,9 +1,25 @@
 ### Available Methods
-* [get_pokemon](#get_pokemonnumber)
+* [get_pokemon_by_name](#get_pokemon_by_namename)
+* [get_pokemon_by_number](#get_pokemon_by_numbernumber)
 * [get_pokemon_counts](#get_pokemon_counts)
 
 ## Methods
-### `.get_pokemon(number)`
+### `.get_pokemon_by_name(name)`
+Returns a list of Pokémon dictionary containing all the forms of the Pokémon specified the Pokémon name.
+
+| Parameter | Type | Optional | Default | Description |
+| --- | --- | --- | --- | --- |
+| name | `String` | ❌ | *none* | The name of the Pokémon |
+
+**Returns:** [Pokemon]
+
+**Example:**
+```py
+pokemon = pokedex.get_pokemon_by_name('pikachu')
+print(pokemon)
+```
+
+### `.get_pokemon_by_number(number)`
 Returns a list of Pokémon dictionary containing all the forms of the Pokémon specified the Pokédex number.
 
 | Parameter | Type | Optional | Default | Description |
@@ -14,7 +30,7 @@ Returns a list of Pokémon dictionary containing all the forms of the Pokémon s
 
 **Example:**
 ```py
-pokemon = pokedex.get_pokemon(658)
+pokemon = pokedex.get_pokemon_by_number(658)
 print(pokemon)
 ```
 

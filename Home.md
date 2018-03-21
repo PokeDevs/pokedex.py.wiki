@@ -5,7 +5,7 @@ Welcome to the `pokedex.py` wiki! Getting started with this library is a piece o
 ```py
 import pokedex
 
-pokedex = pokedex.client(version, user_agent)
+pokedex = pokedex.Pokedex(version, user_agent)
 ```
 | Parameter | Type | Optional | Default | Description |
 | --- | --- | --- | --- | --- |

@@ -3,7 +3,7 @@ Welcome to the `pokedex.py` wiki! Getting started with this library is a piece o
 # Pokedex
 ## Constructor
 ```py
-import pokedex
+from pokedex import pokedex
 
 pokedex = pokedex.Pokedex(version, user_agent)
 ```
